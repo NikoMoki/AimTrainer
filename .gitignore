@@ -1,0 +1,23 @@
+# Unreal generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio and IDE state
+.vs/
+.vscode/
+*.suo
+*.user
+*.opensdf
+*.sdf
+
+# Generated Visual Studio solutions and project files
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+
+# OS metadata
+Thumbs.db
+Desktop.ini
